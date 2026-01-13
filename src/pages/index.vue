@@ -78,7 +78,7 @@ const uploadExcel = async (options: any) => {
   }
 };
 
-const downloadTemplate = () => {
-  window.open("/template.xlsx");
-};
+// const downloadTemplate = () => {
+//   window.open("/template.xlsx");
+// };
 </script>
